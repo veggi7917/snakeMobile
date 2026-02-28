@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "SnakePlatform",
+    "slug": "snake-platform",
+    "scheme": "snakeplatform",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"],
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.snakeplatform"
+    },
+    "android": {
+      "package": "com.example.snakeplatform"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Snake Platform to use your photos for custom bubble textures."
+        }
+      ]
+    ],
+    "extra": {
+      "apiBaseUrl": "${EXPO_PUBLIC_API_BASE_URL}"
+    }
+  }
+}

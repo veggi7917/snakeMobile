@@ -1,0 +1,22 @@
+node_modules
+npm-debug.log*
+.yarn-integrity
+.DS_Store
+.env
+.env.*
+!.env.example
+coverage
+*.log
+
+# Expo / RN
+.expo
+.expo-shared
+dist
+android
+ios
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+.vscode
